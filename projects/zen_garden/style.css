@@ -8,9 +8,10 @@
 */
 body{
     background-color: orange;
+    border:solid black 3px;
 }
 #disclaimer{
-    background-color: #ffcbcb;
+    background-color: #FFA756;
     border: 1px darkred solid;
 font-size: 30px;
 text-align: center;
@@ -28,7 +29,7 @@ ul{
     list-style-type: none;
     padding: 0px;
     margin:30px;
-    background color: orange;
+    background-color: orange;
     justify-content: space-around;
 }
 a{
@@ -36,4 +37,11 @@ a{
 }
 img{
     filter: grayscale(100%);
+    max-width: 50%;
+    height: auto;
+
+}
+p{
+    font-size:20px;
+    font: serif;
 }

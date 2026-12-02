@@ -44,3 +44,22 @@ img{
 p{
     font-size:20px;
 }
+#hero{
+    max-width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:10;
+    max-width:  1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.card-list img{
+    width: 50%;
+    height: auto;
+}

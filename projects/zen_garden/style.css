@@ -63,3 +63,9 @@ p{
     width: 50%;
     height: auto;
 }
+.quick-link-list {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 100px; 
+}
+    

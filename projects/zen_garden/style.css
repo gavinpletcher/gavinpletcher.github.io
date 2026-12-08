@@ -68,4 +68,25 @@ display: grid;
 grid-template-columns: repeat(3, 1fr);
 gap: 100px; 
 }
-    
+p{
+font-family: fantasy, serif;    
+    border: solid, 2px, black;
+}
+a img{
+    max-width: 200px;
+    max-height: auto;
+}
+footer p{
+    font-size: 10px;
+}
+.button{
+    font-size: 20px;
+    font-style: bold;
+    border: solid grey 3px;
+    font: bold;
+    padding: 5px;
+    color: darkgreen;
+}
+#hero{
+
+}

@@ -62,6 +62,9 @@ p{
 .card-list img{
     width: 50%;
     height: auto;
+    aspect-ratio: 4/4;
+    object-fit: cover;
+    display: block;
 }
 .quick-link-list {
 display: grid;
@@ -74,18 +77,18 @@ font-family: fantasy, serif;
 }
 a img{
     max-width: 200px;
-    max-height: auto;
+    height: auto;
 }
 footer p{
     font-size: 10px;
 }
 .button{
-    font-size: 20px;
+    font-size: 25px;
     font-style: bold;
     border: solid grey 3px;
     font: bold;
     padding: 5px;
-    color: darkgreen;
+    color: black;
 }
 #hero{
 
